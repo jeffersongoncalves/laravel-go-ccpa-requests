@@ -2,6 +2,10 @@
 
 # Laravel Go CCPA Requests
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-requests?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-requests/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-requests/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-requests/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ccpa-requests?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA verifiable consumer requests (Cal. Civ. Code §§1798.105, 1798.106, 1798.110 and 1798.115) for [Laravel for Go](https://go.laravel.com): open a request, acknowledge it within 10 business days (CCPA Regulations §7021), verify the requester, fulfil the right to know (a JSON export on a disk) or to delete (the erasure of [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy)) on its own, answer corrections by hand, track the 45-day deadline and its one 45-day extension (§1798.130(a)(2)(A)) and list overdue requests (`ccpa:requests-overdue`).
 
 Go port of [jeffersongoncalves/laravel-ccpa-requests](https://github.com/jeffersongoncalves/laravel-ccpa-requests).
